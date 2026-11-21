@@ -121,8 +121,8 @@ Todos los servicios backend aplican rate limiting y security headers:
 ### Variables Gestionadas
 
 ```
-JWT_SECRET_KEY=deaa123
-CASOS_SECRET_KEY=7c1c8bd5bf5cf8d6be0c534c67c2e9f0ecad01f5d521bc90f8e45a550e4f4cf2
+JWT_SECRET_KEY=<CHANGE_ME>
+CASOS_SECRET_KEY=<CHANGE_ME>
 REDIS_PASSWORD=<password>
 MYSQL_ROOT_PASSWORD=<password>
 MYSQL_PASSWORD=<password>
